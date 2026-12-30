@@ -1,5 +1,6 @@
 Company Name,Industry,Symbol,Series,ISIN Code
 A G Universal Ltd.,Capital Goods,AGUL,ST,INE0O6N01012
+ABH Healthcare Ltd.,Healthcare,ABH,SM,INE1R2M01019
 ABS Marine Services Ltd.,Services,ABSMARINE,SM,INE0QRV01016
 ANB Metal Cast Ltd.,Capital Goods,AMCL,SM,INE0VG001016
 ANI Integrated Services Ltd.,Services,AISL,ST,INE635Y01015
@@ -37,6 +38,7 @@ Amba Auto Sales and Services Ltd.,Automobile and Auto Components,AMBAAUTO,SM,INE
 Ambani Orgochem Ltd.,Chemicals,AMBANIORGO,ST,INE00C501018
 Ameya Precision Engineers Ltd.,Capital Goods,AMEYA,ST,INE0KT901015
 Amiable Logistics (India) Ltd.,Services,AMIABLE,SM,INE0MTP01013
+Anawil Wire and Engineering Ltd.,Capital Goods,ANAWIL,SM,INE1J5V01013
 Anlon Technology Solutions Ltd.,Services,ANLON,SM,INE0LR101013
 Anondita Medicare Ltd.,Fast Moving Consumer Goods,ANONDITA,SM,INE0VTV01012
 Anya Polytech & Fertilizers Ltd.,Chemicals,ANYA,SM,INE0SI601032
@@ -48,8 +50,8 @@ Arihant Academy Ltd.,Consumer Services,ARIHANTACA,SM,INE0NCC01015
 Armour Security (India) Ltd.,Services,ARMOUR,SM,INE0TZX01019
 Arunaya Organics Ltd.,Chemicals,ARUNAYA,SM,INE0TTG01017
 Arvind Port and Infra Ltd.,Services,ARVINDPORT,SM,INE0P4T01013
-Ascom Leasing & Investments Ltd.,Financial Services,ASCOM,SM,INE08KD01015
 Ashapura Logistics Ltd.,Services,ASHALOG,SM,INE0LAA01017
+Ashutosh Fibre Ltd.,Textiles,ASHUTOSH,SM,INE19FR01012
 Ashwini Container Movers Ltd.,Services,ASHWINI,SM,INE1A6Q01010
 Aspire & Innovative Advertising Ltd.,Consumer Durables,ASPIRE,ST,INE0S7801010
 Atmastco Ltd.,Construction,ATMASTCO,SM,INE05DH01017
@@ -58,6 +60,7 @@ Australian Premium Solar (India) Limited,Capital Goods,APS,SM,INE0P0001010
 Avana Electrosystems Ltd.,Capital Goods,AVANA,SM,INE1KU201016
 Avi Ansh Textile Ltd.,Textiles,AVIANSH,SM,INE0TFB01017
 Avience Biomedicals Ltd.,Healthcare,AVIENCE,SM,INE0V9I01017
+Axiom Gas Engineering Ltd.,Oil Gas & Consumable Fuels,AXIOMGAS,SM,INE16J201028
 B.A.G. Convergence Ltd.,Media Entertainment & Publication,BAGDIGITAL,SM,INE17CQ01015
 BEACON TRUSTEESHIP Ltd.,Financial Services,BEACON,SM,INE639X01027
 BEW Engineering Ltd.,Capital Goods,BEWLTD,SM,INE0HQI01014
@@ -67,6 +70,7 @@ Balaji Phosphates Ltd.,Chemicals,BALAJIPHOS,ST,INE0PQ601019
 Barflex Polyfilms Ltd.,Capital Goods,BARFLEX,SM,INE0QX401014
 Basilic Fly Studio Ltd.,Media Entertainment & Publication,BASILIC,SM,INE0OCC01013
 Baweja Studios Ltd.,Media Entertainment & Publication,BAWEJA,SM,INE0JFJ01011
+Bench Mark Infotech Services Ltd.,Information Technology,BMISL,ST,INE2OKU01014
 Bhadora Industries Ltd.,Capital Goods,BHADORA,SM,INE0ZRC01017
 Bikewo Green Tech Ltd.,Automobile and Auto Components,BIKEWO,ST,INE0SQH01013
 Bio Medica Laboratories Ltd.,Healthcare,BMLL,SM,INE1BKA01015
@@ -98,8 +102,10 @@ Committed Cargo Care Ltd.,Services,COMMITTED,SM,INE597Z01014
 Connplex Cinemas Ltd.,Media Entertainment & Publication,CONNPLEX,SM,INE0EAS01014
 Continental Seeds and Chemicals Ltd.,Fast Moving Consumer Goods,CONTI,SM,INE340Z01019
 Cool Caps Industries Ltd.,Capital Goods,COOLCAPS,SM,INE0HS001028
+Coreintegra Consulting Services Ltd.,Services,COREIN,ST,INE11ES01010
 Crayons Advertising Ltd.,Media Entertainment & Publication,CRAYONS,SM,INE0OFK01019
 Creative Graphics Solutions India Ltd.,Capital Goods,CGRAPHICS,SM,INE0R7401011
+Credent Connect N Care Ltd.,Healthcare,CREDENT,ST,INE1KPX01025
 Crop Life Science Ltd.,Chemicals,CLSL,ST,INE00NH01017
 Curis Lifesciences Ltd.,Healthcare,CURIS,SM,INE1BZN01016
 Current Infraprojects Ltd.,Construction,CURRENT,SM,INE1CRQ01014
@@ -116,7 +122,6 @@ Delaplex Ltd.,Information Technology,DELAPLEX,ST,INE0SK801018
 Delta Autocorp Ltd.,Automobile and Auto Components,DELTIC,SM,INE0XRN01019
 Dhanlaxmi Crop Science Ltd.,Fast Moving Consumer Goods,DHANLAXMI,SM,INE0V9V01010
 Dhansa Labs Ltd.,Chemicals,DHANSA,SM,INE0M3I01029
-Dhanuka Infra Realty Ltd.,Realty,DIRL,SM,INE704V01015
 Dhara Rail Projects Ltd.,Services,DHARARAIL,SM,INE2HJL01019
 Dhariwalcorp Ltd.,Chemicals,DHARIWAL,SM,INE0YRN01025
 Diensten Tech Ltd.,Services,DTL,SM,INE0JRD01019
@@ -148,9 +153,11 @@ Envirotech Systems Ltd.,Capital Goods,ENVIRO,SM,INE0SUH01015
 Eppeltone Engineers Ltd.,Capital Goods,EEPL,SM,INE11HF01010
 Esconet Technologies Ltd.,Information Technology,ESCONET,ST,INE0RQZ01017
 Esprit Stones Ltd.,Consumer Durables,ESPRIT,SM,INE0SBP01018
+Eventions Ltd.,Consumer Services,EVENTIONS,SM,INE20M201019
 Excellent Wires and Packaging Ltd.,Capital Goods,EXCELLENT,ST,INE0Y4801011
 Exim Routes Ltd.,Forest Materials,EXIMROUTES,SM,INE19I001020
 Falcon Technoprojects India Ltd.,Services,FALCONTECH,SM,INE0PQK01013
+Fascinate Textiles Ltd.,Textiles,FASCINATE,ST,INE1Q2D01019
 Felix Industries Ltd.,Utilities,FELIX,SM,INE901X01013
 Fidel Softech Ltd.,Information Technology,FIDEL,SM,INE0LQQ01019
 Finbud Financial Services Ltd.,Financial Services,FINBUD,SM,INE0EDU01014
@@ -180,17 +187,20 @@ Goldstar Power Ltd.,Automobile and Auto Components,GOLDSTAR,ST,INE405Y01021
 Goyal Salt Ltd.,Fast Moving Consumer Goods,GOYALSALT,SM,INE0QFE01017
 Grand Continent Hotels Ltd.,Consumer Services,GCHOTELS,SM,INE12E301017
 Graphisads Ltd.,Media Entertainment & Publication,GRAPHISAD,SM,INE0POU01017
+Green Asia Impex Ltd.,Fast Moving Consumer Goods,GREENASIA,SM,INE1WDS01018
 Greenchef Appliances Ltd.,Consumer Durables,GREENCHEF,SM,INE0O7P01015
 Greenleaf Envirotech Ltd.,Utilities,GREENLEAF,SM,INE0PLX01017
 Gretex Industries Ltd.,Media Entertainment & Publication,GRETEX,SM,INE985P01012
 Grover Jewells Ltd.,Consumer Durables,GJL,ST,INE1TY801010
 Gurunanak Agriculture India Ltd.,Capital Goods,GURUNANAK,SM,INE1CCX01012
+HGS (India) Ltd.,Capital Goods,HGSINDIALT,SM,INE813R01012
 HP Telecom India Ltd.,Services,HPTL,ST,INE0VA601019
 HRH Next Services Ltd.,Services,HRHNEXT,SM,INE0R3501012
 HVAX Technologies Ltd.,Construction,HVAX,SM,INE0TO501019
 Happy Square Outsourcing Services Ltd.,Services,WHITEFORCE,SM,INE0TLP01015
 Happy Steels Ltd.,Automobile and Auto Components,HAPPY,SM,INE1GFG01011
 Hi-Green Carbon Ltd.,Utilities,HIGREEN,SM,INE0PIC01017
+Himalayan Solar Ltd.,Capital Goods,HIMALAYAN,SM,INE1B7I01014
 Hoac Foods India Ltd.,Fast Moving Consumer Goods,HOACFOODS,SM,INE0S6S01017
 Holmarc Opto-Mechatronics Ltd.,Capital Goods,HOLMARC,SM,INE0LXA01019
 Homesfy Realty Ltd.,Realty,HOMESFY,SM,INE0N7F01017
@@ -238,6 +248,7 @@ Kaushalya Logistics Ltd.,Consumer Services,KLL,SM,INE0Q2V01012
 Kay Cee Energy & Infra Ltd.,Capital Goods,KCEIL,SM,INE0RCG01017
 Kaytex Fabrics Ltd.,Textiles,KAYTEX,SM,INE13ZD01013
 Ken Enterprises Ltd.,Textiles,KEN,SM,INE15DO01012
+Kheria Autocomp Ltd.,Automobile and Auto Components,KHERIAAUTO,SM,INE0HOL01013
 Konstelec Engineers Ltd.,Construction,KONSTELEC,SM,INE0QEI01011
 Kontor Space Ltd.,Services,KONTOR,SM,INE0KZ301010
 Kore Digital Ltd.,Telecommunication,KDL,SM,INE0O4R01018
@@ -249,8 +260,8 @@ Lead Reclaim And Rubber Products Ltd.,Capital Goods,LRRPL,SM,INE0H4B01011
 M.V.K. Agro Food Product Ltd.,Fast Moving Consumer Goods,MVKAGRO,ST,INE0SGC01015
 MILTON INDUSTRIES LTD.,Consumer Durables,MILTON,ST,INE376Y01016
 Macobs Technologies Ltd.,Fast Moving Consumer Goods,MACOBSTECH,SM,INE0R0J01010
+Madhur Knit Crafts Ltd.,Textiles,MADHURKNIT,ST,INE1P5601010
 Madhusudan Masala Ltd.,Fast Moving Consumer Goods,MADHUSUDAN,SM,INE0P6701019
-Madhya Pradesh Today Media Ltd.,Media Entertainment & Publication,MPTODAY,SM,INE105Y01019
 Magson Retail And Distribution Ltd.,Consumer Services,MAGSON,SM,INE0O1S01012
 Mahendra Realtors & Infrastructure Ltd.,Construction,MRIL,SM,INE632Q01018
 Mahickra Chemicals Ltd.,Chemicals,MAHICKRA,SM,INE961Y01015
@@ -272,12 +283,14 @@ Master Components Ltd.,Capital Goods,MASTER,SM,INE0OJM01017
 Matrix Geo Solutions Ltd.,Information Technology,MGSL,SM,INE132901013
 Maxposure Ltd.,Media Entertainment & Publication,MAXPOSURE,SM,INE0ECC01022
 Maxvolt Energy Industries Ltd.,Automobile and Auto Components,MAXVOLT,SM,INE10A501018
+Maxwell Engineering Solutions Ltd.,Capital Goods,MAXENGS,SM,INE1W3F01014
 Mayasheel Ventures Ltd.,Construction,MAYASHEEL,SM,INE0ZTO01018
 Mcon Rasayan India Ltd.,Construction Materials,MCON,SM,INE0O4M01019
 Medicamen Organics Ltd.,Healthcare,MEDIORG,SM,INE0PE401018
 Medistep Healthcare Ltd.,Fast Moving Consumer Goods,MEDISTEP,SM,INE0UOY01019
 Mega Flex Plastics Ltd.,Capital Goods,MEGAFLEX,ST,INE0G1D01014
 Megatherm Induction Ltd.,Capital Goods,MEGATHERM,SM,INE531R01010
+Metalic Technoforge Ltd.,Capital Goods,METALIC,SM,INE1II801013
 Micropro Software Solutions Ltd.,Information Technology,MICROPRO,SM,INE0PZK01014
 Mobilise App Lab Ltd.,Information Technology,MOBILISE,SM,INE1YNB01019
 Mohini Health & Hygiene Ltd.,Healthcare,MHHL,SM,INE450S01011
@@ -306,6 +319,7 @@ OBSC Perfection Ltd.,Automobile and Auto Components,OBSCP,SM,INE0YHV01011
 Omfurn India Ltd.,Consumer Durables,OMFURN,SM,INE338Y01016
 On Door Concepts Ltd.,Consumer Services,ONDOOR,SM,INE00ER01015
 Onyx Biotec Ltd.,Healthcare,ONYX,SM,INE0WVU01018
+Optimystix Entertainment India Ltd.,Media Entertainment & Publication,OPTIMYSTIX,SM,INE1JZB01022
 Optivalue Tek Consulting Ltd.,Information Technology,OPTIVALUE,ST,INE15B101011
 Oriana Power Ltd.,Capital Goods,ORIANA,SM,INE0OUT01027
 Osel Devices Ltd.,Healthcare,OSELDEVICE,SM,INE0RMF01018
@@ -313,7 +327,7 @@ Owais Metal and Mineral Processing Ltd.,Metals & Mining,OWAIS,SM,INE0R8M01017
 P S Raj Steels Ltd.,Capital Goods,PSRAJ,SM,INE0XUS01020
 P. E. Analytics Ltd.,Realty,PROPEQUITY,SM,INE0KN801013
 PARAMOUNT DYE TEC Ltd.,Textiles,PARAMOUNT,SM,INE0TG801013
-PARAMPARA DAIRY DELIGHTS LTD.,Capital Goods,PARAMPARA,SM,INE749Y01014
+Papadmalji Agro Foods Ltd.,Fast Moving Consumer Goods,PAPADMALJI,SM,INE1V7901010
 Paragon Fine and Speciality Chemical Ltd.,Chemicals,PARAGON,SM,INE0N4G01012
 Paramatrix Technologies Ltd.,Information Technology,PARAMATRIX,SM,INE0S2W01018
 Paramount Speciality Forgings Ltd.,Capital Goods,PSFL,SM,INE0Q6001012
@@ -328,8 +342,10 @@ Phoenix Overseas Ltd.,Services,PHOGLOBAL,SM,INE0FPO01018
 Picturepost Studios Ltd.,Media Entertainment & Publication,PPSL,SM,INE0YAL01017
 Plada Infotech Services Ltd.,Services,PLADAINFO,SM,INE0PXD01014
 Polysil Irrigation Systems Ltd.,Capital Goods,POLYSIL,SM,INE517M01028
+Pooja Logistics Ltd.,Services,POOJALOGIS,SM,INE1C2Q01017
 Positron Energy Ltd.,Services,POSITRON,ST,INE0S3H01017
 Pramara Promotions Ltd.,Media Entertainment & Publication,PRAMARA,ST,INE0O7A01017
+Pramodini Medicare Ltd.,Healthcare,PRAMODINI,SM,INE2JG601017
 Pranik Logistics Ltd.,Services,PRANIK,SM,INE0VJG01014
 Pratham EPC Projects Ltd.,Construction,PRATHAM,SM,INE0QA601016
 Precision Metaliks Ltd.,Automobile and Auto Components,PRECISION,SM,INE0HKW01018
@@ -341,6 +357,7 @@ Pritika Engineering Components Ltd.,Automobile and Auto Components,PRITIKA,SM,IN
 Prizor Viztech Ltd.,Capital Goods,PRIZOR,SM,INE0V9N01017
 Pro FX Tech Ltd.,Consumer Durables,PROFX,SM,INE0VJT01017
 Prolife Industries Ltd.,Chemicals,PROLIFE,SM,INE994V01012
+Propshop Events and Exhibitions Ltd.,Services,PROPSHOP,SM,INE1FFX01018
 Proventus Agrocom Ltd.,Fast Moving Consumer Goods,PROV,SM,INE0ONE01016
 Pulz Electronics Ltd.,Consumer Durables,PULZ,ST,INE335X01014
 Purple United Sales Ltd.,Textiles,PURPLEUTED,SM,INE0P5R01014
@@ -349,9 +366,11 @@ Pushpa Jewellers Ltd.,Consumer Durables,PUSHPA,SM,INE154801018
 Q-Line Biotech Ltd.,Healthcare,QLINE,SM,INE1G2W01011
 QUADPRO ITES Ltd.,Information Technology,QUADPRO,SM,INE0GOJ01027
 QVC Exports Ltd.,Metals & Mining,QVCEL,SM,INE0KZF01015
+Qualiance International Ltd.,Textiles,QUALIANCE,SM,INE1XJ401012
 Quality Foils (India) Ltd.,Capital Goods,QFIL,SM,INE0O1M01015
 Quest Laboratories Ltd.,Healthcare,QUESTLAB,SM,INE0TNW01017
 Quicktouch Technologies Ltd.,Services,QUICKTOUCH,ST,INE0K4D01020
+R.K. Fashion Accessories Ltd.,Consumer Durables,RKFAL,SM,INE2O2Y01016
 RBM Infracon Ltd.,Oil Gas & Consumable Fuels,RBMINFRA,SM,INE0NA301016
 RFBL Flexi Pack Ltd.,Capital Goods,RFBL,ST,INE0V2V01015
 RNFI Services Ltd.,Financial Services,RNFI,SM,INE0SA001017
@@ -364,11 +383,11 @@ Rama Telecom Ltd.,Telecommunication,RTL,SM,INE14W901010
 Ramdevbaba Solvent Ltd.,Fast Moving Consumer Goods,RBS,SM,INE0RJH01010
 Rapid Fleet Management Services Ltd.,Services,RAPIDFLEET,SM,INE0QX901013
 Rappid Valves (India) Ltd.,Capital Goods,RAPPID,SM,INE0MVO01012
+Ravita Engineering Services Ltd.,Construction,RAVITA,SM,INE1UEL01023
 Readymix Construction Machinery Ltd.,Capital Goods,READYMIX,SM,INE10QL01011
 Refractory Shapes Ltd.,Capital Goods,REFRACTORY,ST,INE0TNX01015
 Remus Pharmaceuticals Ltd.,Healthcare,REMUS,SM,INE0O5T01011
 Renol Polychem Ltd.,Chemicals,RNPL,SM,INE0VZX01015
-Rex Pipes and Cables Industries Ltd.,Capital Goods,REXPIPES,SM,INE00D001018
 Rexpro Enterprises Ltd.,Consumer Durables,REXPRO,SM,INE113601012
 Richa Info Systems Ltd.,Information Technology,RICHA,SM,INE0J1P01015
 Rite Zone Chemcon India Ltd.,Chemicals,RITEZONE,SM,INE0MRA01019
@@ -405,6 +424,7 @@ Sawaliya Food Products Ltd.,Fast Moving Consumer Goods,SAWALIYA,SM,INE10VS01016
 Sellowrap Industries Ltd.,Automobile and Auto Components,SELLOWRAP,SM,INE0IJF01013
 Service Care Ltd.,Services,SERVICE,SM,INE0P1Q01015
 Shanthala FMCG Products Ltd.,Services,SHANTHALA,SM,INE0Q9Q01017
+Shanti Inorganics Ltd.,Chemicals,SHANTIINOR,SM,INE1ZEE01019
 Sharp Chucks and Machines Ltd.,Capital Goods,SCML,SM,INE460Q01014
 Sheel Biotech Ltd.,Services,SHEEL,SM,INE0YJV01017
 Sheetal Universal Ltd.,Fast Moving Consumer Goods,SHEETAL,SM,INE04VX01019
@@ -430,6 +450,7 @@ Silkflex Polymers (India) Ltd.,Chemicals,SILKFLEX,ST,INE0STN01015
 Silky Overseas Ltd.,Textiles,SILKY,SM,INE0SN801015
 Simca Advertising Ltd.,Media Entertainment & Publication,SIMCA,ST,INE1K4J01018
 Singlon Ltd.,Capital Goods,SINGLON,ST,INE01ZJ01015
+Skytech Infinite Platform Ltd.,Capital Goods,SKYTECH,SM,INE0VFE01017
 Slone Infosystems Ltd.,Information Technology,SLONE,SM,INE0SMA01017
 Smarten Power Systems Ltd.,Capital Goods,SMARTEN,ST,INE14GK01016
 Snehaa Organics Ltd.,Chemicals,SNEHAA,SM,INE1OIC01018
@@ -439,6 +460,7 @@ Sonu Infratech Ltd.,Construction,SONUINFRA,SM,INE0JZA01018
 Sotac Pharmaceuticals Ltd.,Healthcare,SOTAC,ST,INE0O2D01012
 Sp Refractories Ltd.,Capital Goods,SPRL,ST,INE0JW501011
 Speb Adhesives Ltd.,Chemicals,SPEB,SM,INE1CW901027
+SpectraA Technology Solutions Ltd.,Capital Goods,SPECTRAA,SM,INE0GAN01010
 Spunweb Nonwoven Ltd.,Textiles,SPUNWEB,SM,INE19QH01010
 Srinibas Pradhan Constructions Ltd.,Construction,SPCON,ST,INE0TPJ01019
 Srivari Spices And Foods Ltd.,Fast Moving Consumer Goods,SSFL,SM,INE0ON201012
@@ -446,6 +468,7 @@ Srivasavi Adhesive Tapes Ltd.,Capital Goods,SRIVASAVI,SM,INE0NPI01014
 Striders Impex Ltd.,Consumer Durables,STRIDERS,SM,INE1XWN01017
 Studio LSD Ltd.,Media Entertainment & Publication,STUDIOLSD,SM,INE17VO01028
 Suba Hotels Ltd.,Consumer Services,SUBAHOTELS,SM,INE0RYR01018
+Sumax Engineering Ltd.,Automobile and Auto Components,SUMAX,SM,INE11Z001019
 Sundrex Oil Company Ltd.,Oil Gas & Consumable Fuels,SOCL,SM,INE0CTB01014
 Sungarner Energies Ltd.,Capital Goods,SEL,SM,INE0O3O01017
 Sunlite Recycling Industries Ltd.,Capital Goods,SUNLITE,SM,INE0U2N01013
@@ -495,10 +518,12 @@ V R Infraspace Ltd.,Realty,VR,SM,INE0QQM01017
 V.L.Infraprojects Ltd.,Construction,VLINFRA,SM,INE0QXL01015
 VADIVARHE SPECIALITY CHEMICALS Ltd.,Chemicals,VSCL,ST,INE551Q01028
 VILIN BIO MED Ltd.,Healthcare,VILINBIO,SM,INE0L4V01013
+Vaibhav Vyapaar Ltd.,Financial Services,LOANFRONT,SM,INE1KAA01025
 Vaidya Sane Ayurved Laboratories Ltd.,Healthcare,MADHAVBAUG,SM,INE0JR301013
 Value 360 Communications Ltd.,Media Entertainment & Publication,VALUE360,ST,INE1E7Y01018
 Vasa Denticity Ltd.,Healthcare,DENTALKART,SM,INE0N5801013
 Vdeal System Ltd.,Capital Goods,VDEAL,SM,INE0U2M01015
+Vedant Poly Fabs Ltd.,Capital Goods,VPFL,SM,INE2RWX01016
 Veekayem Fashion and Apparels Ltd.,Textiles,VEEKAYEM,ST,INE0KTW01013
 Veritaas Advertising Ltd.,Media Entertainment & Publication,VERITAAS,SM,INE0SRI01019
 Vertexplus Technologies Ltd.,Information Technology,VERTEXPLUS,SM,INE0NLB01018
@@ -508,9 +533,11 @@ Vigor Plast India Ltd.,Capital Goods,VIGOR,SM,INE1DM601016
 Vijaypd Ceutical Ltd.,Consumer Services,VIJAYPD,SM,INE0WL901019
 Vilas Transcore Ltd.,Capital Goods,VILAS,SM,INE0AZY01017
 Vinit Mobile Ltd.,Consumer Services,VMOBILE,ST,INE27V201011
+Vinod Texworld Ltd.,Textiles,VINOD,SM,INE1A5U01014
 Vinsys IT Services India Ltd.,Consumer Services,VINSYS,SM,INE0OSJ01014
 Vinyas Innovative Technologies Ltd.,Capital Goods,VINYAS,SM,INE0OLS01010
 Virtual Galaxy Infotech Ltd.,Information Technology,VGINFOTECH,SM,INE0VRH01015
+Visaman Global Sales Ltd.,Capital Goods,VISAMAN,SM,INE0BHK01012
 Visdem Technosys Ltd.,Consumer Durables,VISDEM,SM,INE0OWX01025
 Vishnusurya Projects and Infra Ltd.,Construction,VISHNUINFR,SM,INE0PQ001012
 Vishwas Agri Seeds Ltd.,Fast Moving Consumer Goods,VISHWAS,SM,INE0S2E01016
