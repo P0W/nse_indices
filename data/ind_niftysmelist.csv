@@ -4,7 +4,7 @@ ABH Healthcare Ltd.,Healthcare,ABH,SM,INE1R2M01019
 ABS Marine Services Ltd.,Services,ABSMARINE,SM,INE0QRV01016
 ANB Metal Cast Ltd.,Capital Goods,AMCL,SM,INE0VG001016
 ANI Integrated Services Ltd.,Services,AISL,ST,INE635Y01015
-ARC Insulation & Insulators Ltd.,Capital Goods,ARCIIL,SM,INE0YDV01010
+ARC Insulation & Insulators Ltd.,Capital Goods,ARCIIL,ST,INE0YDV01010
 ARISTO BIO-TECH AND LIFESCIENCE Ltd.,Chemicals,ARISTO,SM,INE082101010
 ATC Energies System Ltd.,Capital Goods,ATCENERGY,SM,INE0V0Q01019
 AVATAR Industries Ltd.,Automobile and Auto Components,AVATAR,SM,INE617I01024
@@ -76,7 +76,7 @@ Bikewo Green Tech Ltd.,Automobile and Auto Components,BIKEWO,ST,INE0SQH01013
 Bio Medica Laboratories Ltd.,Healthcare,BMLL,SM,INE1BKA01015
 Biopol Chemicals Ltd.,Chemicals,BIOPOL,ST,INE0XW001014
 Blue Water Logistics Ltd.,Services,BLUEWATER,ST,INE0X3M01010
-Bombay Metrics Supply Chain Ltd.,Services,BMETRICS,ST,INE0I3Y01014
+Bombay Metrics Supply Chain Ltd.,Capital Goods,BMETRICS,ST,INE0I3Y01014
 Boss Packaging Solutions Ltd.,Capital Goods,BOSS,SM,INE0QNI01012
 Brace Port Logistics Ltd.,Services,BRACEPORT,ST,INE0R4Z01018
 Brandman Retail Ltd.,Consumer Durables,BRANDMAN,SM,INE0XUD01014
@@ -302,7 +302,7 @@ Moxsh Overseas Educon Ltd.,Consumer Services,MOXSH,ST,INE0N6D01014
 Munish Forge Ltd.,Capital Goods,MUNISH,SM,INE1K8Y01018
 My Mudra Fincorp Ltd.,Financial Services,MYMUDRA,SM,INE0RVQ01016
 N R Vandana Tex Industries Ltd.,Textiles,NRVANDANA,SM,INE104101014
-NET AVENUE TECHNOLOGIES Ltd.,Consumer Services,CBAZAAR,SM,INE518X01015
+NET AVENUE TECHNOLOGIES Ltd.,Consumer Services,CBAZAAR,ST,INE518X01015
 NFP Sampoorna Foods Ltd.,Fast Moving Consumer Goods,NFPSAMPOOR,SM,INE0T1501010
 NIKITA GREENTECH RECYCLING Ltd.,Forest Materials,NIKITA,SM,INE0FLF01015
 Naman Industries Proxima Ltd.,Consumer Durables,NAMAN,SM,INE0RJM01010
@@ -334,7 +334,7 @@ Paramount Speciality Forgings Ltd.,Capital Goods,PSFL,SM,INE0Q6001012
 Parth Electricals & Engineering Ltd.,Capital Goods,PARTH,SM,INE1H7V01011
 Party Cruisers Ltd.,Consumer Services,PARTYCRUS,SM,INE06ZX01015
 Patil Automation Ltd.,Capital Goods,PATILAUTOM,SM,INE17GV01016
-Pelatro Ltd.,Media Entertainment & Publication,PELATRO,SM,INE0VG601013
+Pelatro Ltd.,Information Technology,PELATRO,SM,INE0VG601013
 Pentagon Rubber Ltd.,Capital Goods,PENTAGON,SM,INE0ORS01017
 Petro Carbon and Chemicals Ltd.,Metals & Mining,PCCL,ST,INE998U01015
 Phantom Digital Effects Ltd.,Media Entertainment & Publication,PHANTOMFX,ST,INE0MLZ01019
@@ -441,7 +441,7 @@ Shri Hare-Krishna Sponge Iron Ltd.,Metals & Mining,SHKSIL,SM,INE0NON01025
 Shri Kanha Stainless Ltd.,Capital Goods,SHRIKANHA,SM,INE1V4601019
 Shri Techtex Ltd.,Capital Goods,SHRITECH,SM,INE0OMF01015
 Shubhlaxmi Jewel Art Ltd.,Consumer Durables,SHUBHLAXMI,SM,INE01Z401013
-Shubhshree Biofuels Energy Ltd.,Capital Goods,SHUBHSHREE,SM,INE0UL701015
+Shubhshree Biofuels Energy Ltd.,Utilities,SHUBHSHREE,SM,INE0UL701015
 Shyam Dhani Industries Ltd.,Fast Moving Consumer Goods,SHYAMDHANI,SM,INE1CRP01016
 Siddhi Cotspin Ltd.,Textiles,SIDDHICOTS,SM,INE0SVO01019
 Siddhika Coatings Ltd.,Consumer Durables,SIDDHIKA,SM,INE0A1E01018
@@ -549,7 +549,7 @@ Walpar Nutritions Ltd.,Healthcare,WALPAR,SM,INE0G2G01015
 Winny Immigration & Education Services Ltd.,Consumer Services,WINNY,SM,INE0S9101013
 Winsol Engineers Ltd.,Construction,WINSOL,SM,INE0S3D01016
 Wise Travel India Ltd.,Services,WTICAB,SM,INE623Y01011
-Wol 3D India Ltd.,Capital Goods,WOL3D,SM,INE0OO201011
+Wol 3D India Ltd.,Capital Goods,WOL3D,ST,INE0OO201011
 Womancart Ltd.,Consumer Services,WOMANCART,SM,INE0Q9601016
 Yaap Digital Ltd.,Media Entertainment & Publication,YAAP,SM,INE0U0J01015
 Yash Optics & Lens Ltd.,Consumer Durables,YASHOPTICS,SM,INE0TO601017
